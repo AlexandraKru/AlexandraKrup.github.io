@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<!-- Объявляем тип документа как HTML5 -->
+<html lang="ru">
+<!-- Открываем корневой элемент HTML, указываем язык страницы - русский -->
+
+<head>
+    <!-- Начало头部 части страницы (служебная информация) -->
+    <meta charset="UTF-8">
+    <!-- Устанавливаем кодировку UTF-8 для поддержки русских букв -->
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Настраиваем отображение на мобильных устройствах -->
+    
+    <title>Моя первая страница</title>
+    <!-- Заголовок вкладки браузера -->
+    
+    <style>
+        /* Начало блока стилей CSS для оформления страницы */
+        body {
+            /* Стили для всего тела страницы */
+            font-family: Arial, sans-serif;
+            /* Устанавливаем шрифт Arial */
+            text-align: center;
+            /* Выравниваем весь текст по центру */
+            padding: 50px;
+            /* Добавляем внутренние отступы 50 пикселей */
+            background-color: #f0f0f0;
+            /* Задаем светло-серый цвет фона */
+        }
+        
+        h1 {
+            /* Стили для заголовка первого уровня */
+            color: #333;
+            /* Темно-серый цвет текста */
+            font-size: 36px;
+            /* Размер шрифта 36 пикселей */
+        }
+        
+        p {
+            /* Стили для параграфов */
+            font-size: 18px;
+            /* Размер шрифта 18 пикселей */
+            color: #666;
+            /* Серый цвет текста */
+            max-width: 600px;
+            /* Максимальная ширина 600 пикселей */
+            margin: 0 auto;
+            /* Центрируем параграф */
+        }
+        
+        img {
+            /* Стили для изображений */
+            max-width: 100%;
+            /* Картинка не превышает ширину экрана */
+            height: auto;
+            /* Автоматическая высота */
+            border-radius: 10px;
+            /* Скругленные углы 10 пикселей */
+            margin: 20px 0;
+            /* Отступы сверху и снизу 20 пикселей */
+        }
+        
+        button {
+            /* Стили для кнопки */
+            padding: 15px 30px;
+            /* Внутренние отступы: 15px сверху/снизу, 30px слева/справа */
+            font-size: 16px;
+            /* Размер шрифта 16 пикселей */
+            background-color: #4CAF50;
+            /* Зеленый цвет фона кнопки */
+            color: white;
+            /* Белый цвет текста */
+            border: none;
+            /* Убираем рамку */
+            border-radius: 5px;
+            /* Скругленные углы 5 пикселей */
+            cursor: pointer;
+            /* Курсор в виде руки при наведении */
+        }
+        
+        button:hover {
+            /* Стили при наведении мыши на кнопку */
+            background-color: #45a049;
+            /* Темно-зеленый цвет при наведении */
+        }
+    </style>
+    <!-- Конец блока стилей CSS -->
+</head>
+<!-- Конец头部 части -->
+
+<body>
+    <!-- Начало видимой части страницы -->
+    
+    <h1>Добро пожаловать на мой сайт!</h1>
+    <!-- Заголовок первого уровня (самый важный) -->
+    
+    <p>
+        <!-- Открываем тег параграфа для обычного текста -->
+        Это пример простой HTML-страницы. Здесь есть заголовок, 
+        текст, изображение и кнопка. HTML - это язык разметки 
+        гипертекста, который используется для создания веб-страниц.
+        <!-- Сам текст параграфа -->
+    </p>
+    <!-- Закрываем тег параграфа -->
+    
+    <img src="https://via.placeholder.com/400x300" alt="Пример изображения-заглушки">
+    <!-- 
+        Тег изображения:
+        src - путь к файлу картинки (здесь ссылка на сервис заглушек)
+        alt - альтернативный текст, если картинка не загрузится
+    -->
+    
+    <button onclick="alert('Привет! Вы нажали на кнопку!')">
+        <!-- 
+            Тег кнопки:
+            onclick - атрибут, который выполняет JavaScript-код при клике
+            alert() - функция, показывающая всплывающее окно с сообщением
+        -->
+        Нажми меня!
+        <!-- Текст внутри кнопки -->
+    </button>
+    <!-- Закрываем тег кнопки -->
+    
+</body>
+<!-- Конец видимой части страницы -->
+
+</html>
+<!-- Закрываем корневой элемент HTML -->
+
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Красивая страница с градиентом</title>
+    <style>
+        /* ===== СТИЛИ ДЛЯ ВСЕЙ СТРАНИЦЫ ===== */
+        body {
+            /* Градиентный фон: от фиолетового к синему под углом 135 градусов */
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            
+            /* Убираем стандартные отступы браузера */
+            margin: 0;
+            
+            /* Устанавливаем высоту на весь экран */
+            min-height: 100vh;
+            
+            /* Используем Flexbox для центрирования содержимого */
+            display: flex;
+            
+            /* Центрируем по горизонтали */
+            justify-content: center;
+            
+            /* Центрируем по вертикали */
+            align-items: center;
+            
+            /* Шрифт страницы - Arial с запасными вариантами */
+            font-family: 'Segoe UI', Arial, sans-serif;
+            
+            /* Убираем стандартный цвет текста (будет задан ниже) */
+            color: #ffffff;
+        }
+
+        /* ===== СТИЛИ ДЛЯ КОНТЕЙНЕРА СОДЕРЖИМОГО ===== */
+        .content-box {
+            /* Полупрозрачный белый фон для читаемости текста */
+            background-color: rgba(255, 255, 255, 0.1);
+            
+            /* Размытие фона за элементом (эффект стекла) */
+            backdrop-filter: blur(10px);
+            
+            /* Скругление углов контейнера на 20 пикселей */
+            border-radius: 20px;
+            
+            /* Внутренние отступы со всех сторон */
+            padding: 50px;
+            
+            /* Максимальная ширина контейнера */
+            max-width: 600px;
+            
+            /* Тень вокруг контейнера: смещение X, смещение Y, размытие, цвет */
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+            
+            /* Тонкая белая рамка для эффекта стекла */
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        /* ===== СТИЛИ ДЛЯ ЗАГОЛОВКА ===== */
+        h1 {
+            /* Белый цвет текста заголовка */
+            color: #ffffff;
+            
+            /* Размер шрифта 2.5em (относительно размера шрифта родителя) */
+            font-size: 2.5em;
+            
+            /* Отступ снизу 20 пикселей */
+            margin-bottom: 20px;
+            
+            /* Толщина шрифта - жирный (700) */
+            font-weight: 700;
+            
+            /* Тень текста: смещение X, смещение Y, размытие, цвет */
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+            
+            /* Выравнивание текста по центру */
+            text-align: center;
+            
+            /* Преобразование текста в заглавные буквы */
+            text-transform: uppercase;
+            
+            /* Межбуквенный интервал 2 пикселя */
+            letter-spacing: 2px;
+        }
+
+        /* ===== СТИЛИ ДЛЯ ПАРАГРАФА ===== */
+        p {
+            /* Белый цвет текста параграфа */
+            color: #ffffff;
+            
+            /* Размер шрифта 1.1em */
+            font-size: 1.1em;
+            
+            /* Высота строки 1.6 для лучшей читаемости */
+            line-height: 1.6;
+            
+            /* Отступ снизу 30 пикселей */
+            margin-bottom: 30px;
+            
+            /* Выравнивание текста по центру */
+            text-align: center;
+            
+            /* Прозрачность текста 90% для мягкости */
+            opacity: 0.9;
+        }
+
+        /* ===== СТИЛИ ДЛЯ ИЗОБРАЖЕНИЯ ===== */
+        img {
+            /* Максимальная ширина 100% от родителя */
+            max-width: 100%;
+            
+            /* Автоматическая высота для сохранения пропорций */
+            height: auto;
+            
+            /* Скругление углов изображения на 15 пикселей */
+            border-radius: 15px;
+            
+            /* Отступ снизу 30 пикселей */
+            margin-bottom: 30px;
+            
+            /* Тень вокруг изображения */
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+            
+            /* Плавный переход при наведении */
+            transition: transform 0.3s ease;
+            
+            /* Отображение как блочный элемент */
+            display: block;
+            
+            /* Центрирование изображения */
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        /* ===== СТИЛИ ДЛЯ ИЗОБРАЖЕНИЯ ПРИ НАВЕДЕНИИ ===== */
+        img:hover {
+            /* Увеличение изображения на 5% при наведении */
+            transform: scale(1.05);
+        }
+
+        /* ===== СТИЛИ ДЛЯ КНОПКИ ===== */
+        button {
+            /* Белый цвет текста кнопки */
+            color: #ffffff;
+            
+            /* Внутренние отступы: 15px сверху/снизу, 40px слева/справа */
+            padding: 15px 40px;
+            
+            /* Размер шрифта 18 пикселей */
+            font-size: 18px;
+            
+            /* Жирный шрифт (600) */
+            font-weight: 600;
+            
+            /* Градиентный фон кнопки: от розового к оранжевому */
+            background: linear-gradient(45deg, #f093fb 0%, #f5576c 100%);
+            
+            /* Скругление углов кнопки на 50 пикселей (полностью круглые) */
+            border-radius: 50px;
+            
+            /* Убираем стандартную рамку */
+            border: none;
+            
+            /* Тень кнопки: смещение X, смещение Y, размытие, цвет */
+            box-shadow: 0 4px 15px rgba(245, 87, 108, 0.4);
+            
+            /* Курсор в виде руки при наведении */
+            cursor: pointer;
+            
+            /* Плавный переход для всех свойств за 0.3 секунды */
+            transition: all 0.3s ease;
+            
+            /* Убираем стандартные отступы */
+            margin: 0 auto;
+            
+            /* Отображение как блочный элемент для центрирования */
+            display: block;
+            
+            /* Преобразование текста в заглавные буквы */
+            text-transform: uppercase;
+            
+            /* Межбуквенный интервал 1 пиксель */
+            letter-spacing: 1px;
+        }
+
+        /* ===== СТИЛИ ДЛЯ КНОПКИ ПРИ НАВЕДЕНИИ ===== */
+        button:hover {
+            /* Поднимаем кнопку на 3 пикселя вверх */
+            transform: translateY(-3px);
+            
+            /* Увеличиваем тень для эффекта "поднятия" */
+            box-shadow: 0 6px 20px rgba(245, 87, 108, 0.6);
+            
+            /* Меняем фон на инвертированный градиент */
+            background: linear-gradient(45deg, #f5576c 0%, #f093fb 100%);
+        }
+
+        /* ===== СТИЛИ ДЛЯ КНОПКИ ПРИ НАЖАТИИ ===== */
+        button:active {
+            /* Возвращаем кнопку на место при нажатии */
+            transform: translateY(-1px);
+            
+            /* Уменьшаем тень */
+            box-shadow: 0 2px 10px rgba(245, 87, 108, 0.4);
+        }
+
+        /* ===== АДАПТИВНОСТЬ ДЛЯ МОБИЛЬНЫХ УСТРОЙСТВ ===== */
+        @media (max-width: 768px) {
+            .content-box {
+                /* Уменьшаем отступы на мобильных */
+                padding: 30px 20px;
+                
+                /* Уменьшаем скругление углов */
+                border-radius: 15px;
+            }
+            
+            h1 {
+                /* Уменьшаем размер заголовка на мобильных */
+                font-size: 2em;
+            }
+            
+            p {
+                /* Уменьшаем размер текста на мобильных */
+                font-size: 1em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Контейнер для всего содержимого -->
+    <div class="content-box">
+        <h1>Добро пожаловать!</h1>
+        
+        <p>
+            Это красивая HTML-страница с градиентным фоном, 
+            белым текстом и стильной кнопкой. Все элементы 
+            имеют тени и скруглённые углы для современного вида.
+        </p>
+        
+        <img src="https://via.placeholder.com/400x250/ffffff/667eea?text=Красивая+Картинка" 
+             alt="Пример изображения">
+        
+        <button onclick="alert('Привет! Вы нажали на красивую кнопку!')">
+            Нажми меня!
+        </button>
+    </div>
+</body>
+</html>
+
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Случайный фон</title>
+    <style>
+        body {
+            margin: 0;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: Arial, sans-serif;
+            transition: background-color 0.5s ease;
+        }
+
+        button {
+            padding: 20px 40px;
+            font-size: 18px;
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+        }
+
+        button:hover {
+            background-color: #45a049;
+            transform: translateY(-2px);
+        }
+    </style>
+</head>
+<body>
+    <button onclick="changeBackgroundAndShowAlert()">
+        Нажми меня!
+    </button>
+
+    <script>
+        function changeBackgroundAndShowAlert() {
+            // Генерируем случайный цвет в формате HEX
+            const randomColor = '#' + Math.floor(Math.random() * 16777215).toString(16).padStart(6, '0');
+            
+            // Меняем цвет фона страницы
+            document.body.style.backgroundColor = randomColor;
+            
+            // Показываем alert
+            alert('Ты нажал кнопку!');
+        }
+    </script>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Персональное приветствие</title>
+    <style>
+        body {
+            margin: 0;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            font-family: 'Segoe UI', Arial, sans-serif;
+        }
+
+        .greeting-box {
+            background-color: rgba(255, 255, 255, 0.95);
+            padding: 50px;
+            border-radius: 20px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+            text-align: center;
+            max-width: 500px;
+        }
+
+        h1 {
+            color: #667eea;
+            font-size: 2.5em;
+            margin-bottom: 20px;
+        }
+
+        .emoji {
+            font-size: 4em;
+            margin-bottom: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="greeting-box">
+        <div class="emoji">👋</div>
+        <h1 id="greeting">Загрузка...</h1>
+    </div>
+
+    <script>
+        // Спрашиваем имя пользователя через prompt
+        let userName = prompt('Пожалуйста, введите ваше имя:');
+
+        // Получаем элемент для вывода приветствия
+        const greetingElement = document.getElementById('greeting');
+
+        // Проверяем, введено ли имя
+        if (userName === null || userName.trim() === '') {
+            // Если имя не введено или нажата кнопка "Отмена"
+            greetingElement.textContent = 'Привет, незнакомец!';
+        } else {
+            // Если имя введено, показываем персональное приветствие
+            // Убираем лишние пробелы и приветствуем
+            userName = userName.trim();
+            greetingElement.textContent = `Привет, ${userName}!`;
+        }
+    </script>
+</body>
+</html>
